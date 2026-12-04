@@ -33,17 +33,11 @@ Interactive slicers for **Year** (2014 to 2017), **Region** (Central, East, Sout
 ### 1. Overview
 KPI cards, Profit by State, and Monthly Sales Trend by Year.
 
-![Overview](01-overview.png)
-
 ### 2. Performance Analysis
 Profit by Sub-Category (waterfall), Profit by Region, and Sales by Segment.
 
-![Performance Analysis](02-performance.png)
-
 ### 3. Deep Dive
 Profit by Discount, and Sales vs Profit by Category.
-
-![Deep Dive](03-deep-dive.png)
 
 ## Key Findings
 - **Top states:** California and New York generate the highest profit by a wide margin, followed by Washington.
