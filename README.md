@@ -14,7 +14,7 @@ An interactive Power BI dashboard built on the Superstore sales dataset (2014 to
 | `Superstore_interactive_dashboard.pbix` | Power BI dashboard file (3 pages) |
 | `overview.png` | Page 1: Overview |
 | `performance.png` | Page 2: Performance Analysis |
-| `Deep-dive.png` | Page 3: Deep Dive |
+| `Deepdive.png` | Page 3: Deep Dive |
 
 ## Key Metrics (KPIs)
 | KPI | Value |
